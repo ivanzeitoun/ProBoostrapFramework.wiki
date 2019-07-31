@@ -10,17 +10,7 @@ git remote add origin https://github.com/ivanzeitoun/ProBoostrapFramework.git
 git push -u origin master
 
 git checkout -b nome da branch //comando para criar uma branch
+
+git clone http://endereçoDoRepositorio //comando para baixar o repositorio
+
 ```
-
-
-echo "# ProBoostrapFramework" >> README.md
-git init
-echo "# ProBoostrapFramework" >> .gitignore
-git add .
-git status
-git commit -m"frase"
-git status
-git remote add origin https://github.com/ivanzeitoun/ProBoostrapFramework.git
-git push -u origin master
-
-git checkout -b nome da branch //comando para criar uma branch
